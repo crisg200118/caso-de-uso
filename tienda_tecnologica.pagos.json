@@ -1,0 +1,240 @@
+[{
+  "_id": {
+    "$oid": "6a0a4231b3386640484c2703"
+  },
+  "order_id": 1,
+  "metodo": "Tarjeta",
+  "cantidad": 128500,
+  "estado": "Completado",
+  "fecha_pago": {
+    "$date": "2026-01-15T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a4231b3386640484c2704"
+  },
+  "order_id": 2,
+  "metodo": "NU",
+  "cantidad": 34500,
+  "estado": "Pendiente",
+  "fecha_pago": {
+    "$date": "2026-01-20T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a4231b3386640484c2705"
+  },
+  "order_id": 3,
+  "metodo": "Bancolombia",
+  "cantidad": 87600,
+  "estado": "Completado",
+  "fecha_pago": {
+    "$date": "2026-02-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a4231b3386640484c2706"
+  },
+  "order_id": 4,
+  "metodo": "Efectivo",
+  "cantidad": 54200,
+  "estado": "Cancelado",
+  "fecha_pago": {
+    "$date": "2026-02-10T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a4231b3386640484c2707"
+  },
+  "order_id": 5,
+  "metodo": "Tarjeta",
+  "cantidad": 234000,
+  "estado": "Completado",
+  "fecha_pago": {
+    "$date": "2026-02-18T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a4231b3386640484c2708"
+  },
+  "order_id": 6,
+  "metodo": "NU",
+  "cantidad": 67800,
+  "estado": "Completado",
+  "fecha_pago": {
+    "$date": "2026-02-25T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a4231b3386640484c2709"
+  },
+  "order_id": 7,
+  "metodo": "Bancolombia",
+  "cantidad": 123400,
+  "estado": "Pendiente",
+  "fecha_pago": {
+    "$date": "2026-03-02T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a4231b3386640484c270a"
+  },
+  "order_id": 8,
+  "metodo": "Efectivo",
+  "cantidad": 45600,
+  "estado": "Completado",
+  "fecha_pago": {
+    "$date": "2026-03-10T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a4231b3386640484c270b"
+  },
+  "order_id": 9,
+  "metodo": "Tarjeta",
+  "cantidad": 98700,
+  "estado": "Completado",
+  "fecha_pago": {
+    "$date": "2026-03-15T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a4231b3386640484c270c"
+  },
+  "order_id": 10,
+  "metodo": "NU",
+  "cantidad": 65400,
+  "estado": "Cancelado",
+  "fecha_pago": {
+    "$date": "2026-03-22T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a4231b3386640484c270d"
+  },
+  "order_id": 11,
+  "metodo": "Bancolombia",
+  "cantidad": 432000,
+  "estado": "Completado",
+  "fecha_pago": {
+    "$date": "2026-04-01T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a4231b3386640484c270e"
+  },
+  "order_id": 12,
+  "metodo": "Efectivo",
+  "cantidad": 76500,
+  "estado": "Pendiente",
+  "fecha_pago": {
+    "$date": "2026-04-08T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a4231b3386640484c270f"
+  },
+  "order_id": 13,
+  "metodo": "Tarjeta",
+  "cantidad": 198700,
+  "estado": "Completado",
+  "fecha_pago": {
+    "$date": "2026-04-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a4231b3386640484c2710"
+  },
+  "order_id": 14,
+  "metodo": "NU",
+  "cantidad": 34500,
+  "estado": "Completado",
+  "fecha_pago": {
+    "$date": "2026-04-20T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a4231b3386640484c2711"
+  },
+  "order_id": 15,
+  "metodo": "Bancolombia",
+  "cantidad": 87650,
+  "estado": "Cancelado",
+  "fecha_pago": {
+    "$date": "2026-04-27T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a4231b3386640484c2712"
+  },
+  "order_id": 16,
+  "metodo": "Efectivo",
+  "cantidad": 23450,
+  "estado": "Completado",
+  "fecha_pago": {
+    "$date": "2026-05-03T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a4231b3386640484c2713"
+  },
+  "order_id": 17,
+  "metodo": "Tarjeta",
+  "cantidad": 567890,
+  "estado": "Pendiente",
+  "fecha_pago": {
+    "$date": "2026-05-10T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a4231b3386640484c2714"
+  },
+  "order_id": 18,
+  "metodo": "NU",
+  "cantidad": 98760,
+  "estado": "Completado",
+  "fecha_pago": {
+    "$date": "2026-05-15T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a4231b3386640484c2715"
+  },
+  "order_id": 19,
+  "metodo": "Bancolombia",
+  "cantidad": 154320,
+  "estado": "Completado",
+  "fecha_pago": {
+    "$date": "2026-05-20T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a4231b3386640484c2716"
+  },
+  "order_id": 20,
+  "metodo": "Tarjeta",
+  "cantidad": 43210,
+  "estado": "Cancelado",
+  "fecha_pago": {
+    "$date": "2026-05-25T00:00:00.000Z"
+  }
+}]

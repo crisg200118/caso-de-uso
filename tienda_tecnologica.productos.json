@@ -1,0 +1,990 @@
+[{
+  "_id": {
+    "$oid": "6a08e3298a95df0b17125191"
+  },
+  "nombre": "Producto 1",
+  "categoria": "General",
+  "precio": 50000,
+  "stock": 100,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b17125192"
+  },
+  "nombre": "Producto 2",
+  "categoria": "General",
+  "precio": 19468,
+  "stock": 69,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b17125193"
+  },
+  "nombre": "Producto 3",
+  "categoria": "General",
+  "precio": 64550,
+  "stock": 76,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b17125194"
+  },
+  "nombre": "Producto 4",
+  "categoria": "General",
+  "precio": 136460,
+  "stock": 36,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b17125195"
+  },
+  "nombre": "Producto 5",
+  "categoria": "General",
+  "precio": 46827,
+  "stock": 47,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b17125196"
+  },
+  "nombre": "Producto 6",
+  "categoria": "General",
+  "precio": 120398,
+  "stock": 57,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b17125197"
+  },
+  "nombre": "Producto 7",
+  "categoria": "General",
+  "precio": 48980,
+  "stock": 11,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b17125198"
+  },
+  "nombre": "Producto 8",
+  "categoria": "General",
+  "precio": 136987,
+  "stock": 42,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b17125199"
+  },
+  "nombre": "Producto 9",
+  "categoria": "General",
+  "precio": 107372,
+  "stock": 69,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b1712519a"
+  },
+  "nombre": "Producto 10",
+  "categoria": "General",
+  "precio": 112914,
+  "stock": 88,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b1712519b"
+  },
+  "nombre": "Producto 11",
+  "categoria": "General",
+  "precio": 148450,
+  "stock": 82,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b1712519c"
+  },
+  "nombre": "Producto 12",
+  "categoria": "General",
+  "precio": 100704,
+  "stock": 91,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b1712519d"
+  },
+  "nombre": "Producto 13",
+  "categoria": "General",
+  "precio": 12803,
+  "stock": 30,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b1712519e"
+  },
+  "nombre": "Producto 14",
+  "categoria": "General",
+  "precio": 153748,
+  "stock": 8,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b1712519f"
+  },
+  "nombre": "Producto 15",
+  "categoria": "General",
+  "precio": 68876,
+  "stock": 17,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251a0"
+  },
+  "nombre": "Producto 16",
+  "categoria": "General",
+  "precio": 127359,
+  "stock": 97,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251a1"
+  },
+  "nombre": "Producto 17",
+  "categoria": "General",
+  "precio": 49788,
+  "stock": 39,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251a2"
+  },
+  "nombre": "Producto 18",
+  "categoria": "General",
+  "precio": 62305,
+  "stock": 43,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251a3"
+  },
+  "nombre": "Producto 19",
+  "categoria": "General",
+  "precio": 57210,
+  "stock": 14,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251a4"
+  },
+  "nombre": "Producto 20",
+  "categoria": "General",
+  "precio": 65365,
+  "stock": 56,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251a5"
+  },
+  "nombre": "Producto 21",
+  "categoria": "General",
+  "precio": 26296,
+  "stock": 34,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251a6"
+  },
+  "nombre": "Producto 22",
+  "categoria": "General",
+  "precio": 144840,
+  "stock": 62,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251a7"
+  },
+  "nombre": "Producto 23",
+  "categoria": "General",
+  "precio": 79880,
+  "stock": 61,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251a8"
+  },
+  "nombre": "Producto 24",
+  "categoria": "General",
+  "precio": 148802,
+  "stock": 3,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251a9"
+  },
+  "nombre": "Producto 25",
+  "categoria": "General",
+  "precio": 79859,
+  "stock": 38,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251aa"
+  },
+  "nombre": "Producto 26",
+  "categoria": "General",
+  "precio": 128232,
+  "stock": 31,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251ab"
+  },
+  "nombre": "Producto 27",
+  "categoria": "General",
+  "precio": 34550,
+  "stock": 91,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251ac"
+  },
+  "nombre": "Producto 28",
+  "categoria": "General",
+  "precio": 62224,
+  "stock": 33,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251ad"
+  },
+  "nombre": "Producto 29",
+  "categoria": "General",
+  "precio": 117032,
+  "stock": 51,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251ae"
+  },
+  "nombre": "Producto 30",
+  "categoria": "General",
+  "precio": 81621,
+  "stock": 68,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251af"
+  },
+  "nombre": "Producto 31",
+  "categoria": "General",
+  "precio": 127369,
+  "stock": 5,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251b0"
+  },
+  "nombre": "Producto 32",
+  "categoria": "General",
+  "precio": 153509,
+  "stock": 3,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251b1"
+  },
+  "nombre": "Producto 33",
+  "categoria": "General",
+  "precio": 38664,
+  "stock": 34,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251b2"
+  },
+  "nombre": "Producto 34",
+  "categoria": "General",
+  "precio": 37538,
+  "stock": 93,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251b3"
+  },
+  "nombre": "Producto 35",
+  "categoria": "General",
+  "precio": 120413,
+  "stock": 45,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251b4"
+  },
+  "nombre": "Producto 36",
+  "categoria": "General",
+  "precio": 99596,
+  "stock": 69,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251b5"
+  },
+  "nombre": "Producto 37",
+  "categoria": "General",
+  "precio": 10005,
+  "stock": 90,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251b6"
+  },
+  "nombre": "Producto 38",
+  "categoria": "General",
+  "precio": 80497,
+  "stock": 51,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251b7"
+  },
+  "nombre": "Producto 39",
+  "categoria": "General",
+  "precio": 78435,
+  "stock": 39,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251b8"
+  },
+  "nombre": "Producto 40",
+  "categoria": "General",
+  "precio": 85407,
+  "stock": 52,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251b9"
+  },
+  "nombre": "Producto 41",
+  "categoria": "General",
+  "precio": 57272,
+  "stock": 12,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251ba"
+  },
+  "nombre": "Producto 42",
+  "categoria": "General",
+  "precio": 95783,
+  "stock": 88,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251bb"
+  },
+  "nombre": "Producto 43",
+  "categoria": "General",
+  "precio": 128320,
+  "stock": 88,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251bc"
+  },
+  "nombre": "Producto 44",
+  "categoria": "General",
+  "precio": 159676,
+  "stock": 78,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251bd"
+  },
+  "nombre": "Producto 45",
+  "categoria": "General",
+  "precio": 47049,
+  "stock": 55,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251be"
+  },
+  "nombre": "Producto 46",
+  "categoria": "General",
+  "precio": 55875,
+  "stock": 41,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251bf"
+  },
+  "nombre": "Producto 47",
+  "categoria": "General",
+  "precio": 27334,
+  "stock": 94,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251c0"
+  },
+  "nombre": "Producto 48",
+  "categoria": "General",
+  "precio": 61767,
+  "stock": 88,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251c1"
+  },
+  "nombre": "Producto 49",
+  "categoria": "General",
+  "precio": 134641,
+  "stock": 82,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251c2"
+  },
+  "nombre": "Producto 50",
+  "categoria": "Accesorios",
+  "precio": 63168,
+  "stock": 63,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251c3"
+  },
+  "nombre": "Producto 51",
+  "categoria": "Accesorios",
+  "precio": 56812,
+  "stock": 90,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251c4"
+  },
+  "nombre": "Producto 52",
+  "categoria": "Accesorios",
+  "precio": 12457,
+  "stock": 98,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251c5"
+  },
+  "nombre": "Producto 53",
+  "categoria": "Accesorios",
+  "precio": 72789,
+  "stock": 5,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251c6"
+  },
+  "nombre": "Producto 54",
+  "categoria": "Accesorios",
+  "precio": 49702,
+  "stock": 1,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251c7"
+  },
+  "nombre": "Producto 55",
+  "categoria": "Accesorios",
+  "precio": 71541,
+  "stock": 22,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251c8"
+  },
+  "nombre": "Producto 56",
+  "categoria": "Accesorios",
+  "precio": 15841,
+  "stock": 8,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251c9"
+  },
+  "nombre": "Producto 57",
+  "categoria": "Accesorios",
+  "precio": 25563,
+  "stock": 56,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251ca"
+  },
+  "nombre": "Producto 58",
+  "categoria": "Accesorios",
+  "precio": 32625,
+  "stock": 76,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251cb"
+  },
+  "nombre": "Producto 59",
+  "categoria": "Accesorios",
+  "precio": 14236,
+  "stock": 18,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251cc"
+  },
+  "nombre": "Producto 60",
+  "categoria": "Accesorios",
+  "precio": 40555,
+  "stock": 72,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251cd"
+  },
+  "nombre": "Producto 61",
+  "categoria": "Accesorios",
+  "precio": 72061,
+  "stock": 25,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251ce"
+  },
+  "nombre": "Producto 62",
+  "categoria": "Accesorios",
+  "precio": 41144,
+  "stock": 5,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251cf"
+  },
+  "nombre": "Producto 63",
+  "categoria": "Accesorios",
+  "precio": 60193,
+  "stock": 22,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251d0"
+  },
+  "nombre": "Producto 64",
+  "categoria": "Accesorios",
+  "precio": 51833,
+  "stock": 24,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251d1"
+  },
+  "nombre": "Producto 65",
+  "categoria": "Accesorios",
+  "precio": 39785,
+  "stock": 13,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251d2"
+  },
+  "nombre": "Producto 66",
+  "categoria": "Accesorios",
+  "precio": 37696,
+  "stock": 15,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251d3"
+  },
+  "nombre": "Producto 67",
+  "categoria": "Accesorios",
+  "precio": 44440,
+  "stock": 84,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251d4"
+  },
+  "nombre": "Producto 68",
+  "categoria": "Accesorios",
+  "precio": 57277,
+  "stock": 16,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251d5"
+  },
+  "nombre": "Producto 69",
+  "categoria": "Accesorios",
+  "precio": 64509,
+  "stock": 71,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251d6"
+  },
+  "nombre": "Producto 70",
+  "categoria": "Accesorios",
+  "precio": 27336,
+  "stock": 84,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251d7"
+  },
+  "nombre": "Producto 71",
+  "categoria": "Accesorios",
+  "precio": 55939,
+  "stock": 95,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251d8"
+  },
+  "nombre": "Producto 72",
+  "categoria": "Accesorios",
+  "precio": 10622,
+  "stock": 49,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251d9"
+  },
+  "nombre": "Producto 73",
+  "categoria": "Accesorios",
+  "precio": 66771,
+  "stock": 0,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251da"
+  },
+  "nombre": "Producto 74",
+  "categoria": "Accesorios",
+  "precio": 24095,
+  "stock": 0,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251db"
+  },
+  "nombre": "Producto 75",
+  "categoria": "Accesorios",
+  "precio": 12809,
+  "stock": 32,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251dc"
+  },
+  "nombre": "Producto 76",
+  "categoria": "Accesorios",
+  "precio": 68819,
+  "stock": 21,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251dd"
+  },
+  "nombre": "Producto 77",
+  "categoria": "Accesorios",
+  "precio": 28492,
+  "stock": 48,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251de"
+  },
+  "nombre": "Producto 78",
+  "categoria": "Accesorios",
+  "precio": 20818,
+  "stock": 75,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251df"
+  },
+  "nombre": "Producto 79",
+  "categoria": "Accesorios",
+  "precio": 20754,
+  "stock": 21,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251e0"
+  },
+  "nombre": "Producto 80",
+  "categoria": "Accesorios",
+  "precio": 26148,
+  "stock": 74,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251e1"
+  },
+  "nombre": "Producto 81",
+  "categoria": "Accesorios",
+  "precio": 73561,
+  "stock": 85,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251e2"
+  },
+  "nombre": "Producto 82",
+  "categoria": "Accesorios",
+  "precio": 47231,
+  "stock": 65,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251e3"
+  },
+  "nombre": "Producto 83",
+  "categoria": "Accesorios",
+  "precio": 30677,
+  "stock": 77,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251e4"
+  },
+  "nombre": "Producto 84",
+  "categoria": "Accesorios",
+  "precio": 34228,
+  "stock": 59,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251e5"
+  },
+  "nombre": "Producto 85",
+  "categoria": "Accesorios",
+  "precio": 27872,
+  "stock": 92,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251e6"
+  },
+  "nombre": "Producto 86",
+  "categoria": "Accesorios",
+  "precio": 69246,
+  "stock": 19,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251e7"
+  },
+  "nombre": "Producto 87",
+  "categoria": "Accesorios",
+  "precio": 21983,
+  "stock": 97,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251e8"
+  },
+  "nombre": "Producto 88",
+  "categoria": "Accesorios",
+  "precio": 61519,
+  "stock": 57,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251e9"
+  },
+  "nombre": "Producto 89",
+  "categoria": "Accesorios",
+  "precio": 68971,
+  "stock": 95,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251ea"
+  },
+  "nombre": "Producto 90",
+  "categoria": "Accesorios",
+  "precio": 24169,
+  "stock": 44,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251eb"
+  },
+  "nombre": "Producto 91",
+  "categoria": "Accesorios",
+  "precio": 36307,
+  "stock": 39,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251ec"
+  },
+  "nombre": "Producto 92",
+  "categoria": "Accesorios",
+  "precio": 33321,
+  "stock": 95,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251ed"
+  },
+  "nombre": "Producto 93",
+  "categoria": "Accesorios",
+  "precio": 71669,
+  "stock": 87,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251ee"
+  },
+  "nombre": "Producto 94",
+  "categoria": "Accesorios",
+  "precio": 42182,
+  "stock": 59,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251ef"
+  },
+  "nombre": "Producto 95",
+  "categoria": "Accesorios",
+  "precio": 22868,
+  "stock": 70,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251f0"
+  },
+  "nombre": "Producto 96",
+  "categoria": "Accesorios",
+  "precio": 54170,
+  "stock": 92,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251f1"
+  },
+  "nombre": "Producto 97",
+  "categoria": "Accesorios",
+  "precio": 40903,
+  "stock": 44,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251f2"
+  },
+  "nombre": "Producto 98",
+  "categoria": "Accesorios",
+  "precio": 43410,
+  "stock": 97,
+  "estado": true
+},
+{
+  "_id": {
+    "$oid": "6a08e3298a95df0b171251f3"
+  },
+  "nombre": "Producto 99",
+  "categoria": "Accesorios",
+  "precio": 42278,
+  "stock": 40,
+  "estado": true
+}]

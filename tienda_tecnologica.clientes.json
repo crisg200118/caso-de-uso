@@ -1,0 +1,192 @@
+[{
+  "_id": {
+    "$oid": "6a0a4212b3386640484c26f0"
+  },
+  "nombre": "Sofía Herrera",
+  "email": "sofia.herrera@gmail.com",
+  "ciudad": "Valledupar",
+  "telefono": "3007654321",
+  "fecha_creacion": {
+    "$date": "2025-03-15T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a4212b3386640484c26f1"
+  },
+  "nombre": "Mateo Gómez",
+  "email": "mateo.gomez@gmail.com",
+  "ciudad": "Medellín",
+  "telefono": "3012345678",
+  "fecha_creacion": {
+    "$date": "2025-04-20T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a4212b3386640484c26f2"
+  },
+  "nombre": "Valentina Rodríguez",
+  "email": "valentina.rodriguez@gmail.com",
+  "ciudad": "Cartagena",
+  "telefono": "3023456789",
+  "fecha_creacion": {
+    "$date": "2025-01-10T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a4212b3386640484c26f3"
+  },
+  "nombre": "Sebastián Martínez",
+  "email": "sebastian.martinez@gmail.com",
+  "ciudad": "Cali",
+  "telefono": "3034567890",
+  "fecha_creacion": {
+    "$date": "2025-02-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a4212b3386640484c26f4"
+  },
+  "nombre": "Isabella López",
+  "email": "isabella.lopez@gmail.com",
+  "ciudad": "Cundinamarca",
+  "telefono": "3045678901",
+  "fecha_creacion": {
+    "$date": "2025-05-18T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a4212b3386640484c26f5"
+  },
+  "nombre": "Nicolás González",
+  "email": "nicolas.gonzalez@gmail.com",
+  "ciudad": "Valledupar",
+  "telefono": "3056789012",
+  "fecha_creacion": {
+    "$date": "2025-06-22T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a4212b3386640484c26f6"
+  },
+  "nombre": "Camila Pérez",
+  "email": "camila.perez@gmail.com",
+  "ciudad": "Medellín",
+  "telefono": "3067890123",
+  "fecha_creacion": {
+    "$date": "2025-07-30T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a4212b3386640484c26f7"
+  },
+  "nombre": "Alejandro Sánchez",
+  "email": "alejandro.sanchez@gmail.com",
+  "ciudad": "Cartagena",
+  "telefono": "3078901234",
+  "fecha_creacion": {
+    "$date": "2025-08-12T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a4212b3386640484c26f8"
+  },
+  "nombre": "Luciana Ramírez",
+  "email": "luciana.ramirez@gmail.com",
+  "ciudad": "Cali",
+  "telefono": "3089012345",
+  "fecha_creacion": {
+    "$date": "2025-09-03T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a4212b3386640484c26f9"
+  },
+  "nombre": "Daniel Torres",
+  "email": "daniel.torres@gmail.com",
+  "ciudad": "Cundinamarca",
+  "telefono": "3090123456",
+  "fecha_creacion": {
+    "$date": "2025-10-17T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a4212b3386640484c26fa"
+  },
+  "nombre": "Mariana Flores",
+  "email": "mariana.flores@gmail.com",
+  "ciudad": "Valledupar",
+  "telefono": "3111234567",
+  "fecha_creacion": {
+    "$date": "2025-11-25T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a4212b3386640484c26fb"
+  },
+  "nombre": "Samuel Castro",
+  "email": "samuel.castro@gmail.com",
+  "ciudad": "Medellín",
+  "telefono": "3122345678",
+  "fecha_creacion": {
+    "$date": "2025-12-08T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a4212b3386640484c26fc"
+  },
+  "nombre": "Victoria Ortega",
+  "email": "victoria.ortega@gmail.com",
+  "ciudad": "Cartagena",
+  "telefono": "3133456789",
+  "fecha_creacion": {
+    "$date": "2025-01-28T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a4212b3386640484c26fd"
+  },
+  "nombre": "Joaquín Morales",
+  "email": "joaquin.morales@gmail.com",
+  "ciudad": "Cali",
+  "telefono": "3144567890",
+  "fecha_creacion": {
+    "$date": "2025-02-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a4212b3386640484c26fe"
+  },
+  "nombre": "Emilia Jiménez",
+  "email": "emilia.jimenez@gmail.com",
+  "ciudad": "Cundinamarca",
+  "telefono": "3155678901",
+  "fecha_creacion": {
+    "$date": "2025-03-09T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a4212b3386640484c26ff"
+  },
+  "nombre": "Lucas Rojas",
+  "email": "lucas.rojas@gmail.com",
+  "ciudad": "Valledupar",
+  "telefono": "3166789012",
+  "fecha_creacion": {
+    "$date": "2025-04-19T00:00:00.000Z"
+  }
+}]

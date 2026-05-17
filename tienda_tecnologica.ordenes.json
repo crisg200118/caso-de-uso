@@ -1,0 +1,450 @@
+[{
+  "_id": {
+    "$oid": "6a0a425cb3386640484c271a"
+  },
+  "orden_id": 1,
+  "cliente_id": 1,
+  "cliente_nombre": "Sofía Herrera",
+  "pago_id": 1,
+  "producto_id": 50,
+  "producto_nombre": "Producto 50",
+  "categoria": "Accesorios",
+  "precio_unitario": 63168,
+  "cantidad": 2,
+  "total": 126336,
+  "fecha_orden": {
+    "$date": "2026-01-15T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a425cb3386640484c271b"
+  },
+  "orden_id": 2,
+  "cliente_id": 3,
+  "cliente_nombre": "Valentina Rodríguez",
+  "pago_id": 2,
+  "producto_id": 15,
+  "producto_nombre": "Producto 15",
+  "categoria": "General",
+  "precio_unitario": 68876,
+  "cantidad": 1,
+  "total": 68876,
+  "fecha_orden": {
+    "$date": "2026-01-20T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a425cb3386640484c271c"
+  },
+  "orden_id": 3,
+  "cliente_id": 5,
+  "cliente_nombre": "Isabella López",
+  "pago_id": 3,
+  "producto_id": 75,
+  "producto_nombre": "Producto 75",
+  "categoria": "Accesorios",
+  "precio_unitario": 12809,
+  "cantidad": 3,
+  "total": 38427,
+  "fecha_orden": {
+    "$date": "2026-02-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a425cb3386640484c271d"
+  },
+  "orden_id": 4,
+  "cliente_id": 7,
+  "cliente_nombre": "Camila Pérez",
+  "pago_id": 4,
+  "producto_id": 8,
+  "producto_nombre": "Producto 8",
+  "categoria": "General",
+  "precio_unitario": 136987,
+  "cantidad": 1,
+  "total": 136987,
+  "fecha_orden": {
+    "$date": "2026-02-10T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a425cb3386640484c271e"
+  },
+  "orden_id": 5,
+  "cliente_id": 9,
+  "cliente_nombre": "Luciana Ramírez",
+  "pago_id": 5,
+  "producto_id": 92,
+  "producto_nombre": "Producto 92",
+  "categoria": "Accesorios",
+  "precio_unitario": 33321,
+  "cantidad": 4,
+  "total": 133284,
+  "fecha_orden": {
+    "$date": "2026-02-18T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a425cb3386640484c271f"
+  },
+  "orden_id": 6,
+  "cliente_id": 2,
+  "cliente_nombre": "Mateo Gómez",
+  "pago_id": 6,
+  "producto_id": 25,
+  "producto_nombre": "Producto 25",
+  "categoria": "General",
+  "precio_unitario": 79859,
+  "cantidad": 2,
+  "total": 159718,
+  "fecha_orden": {
+    "$date": "2026-02-25T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a425cb3386640484c2720"
+  },
+  "orden_id": 7,
+  "cliente_id": 4,
+  "cliente_nombre": "Sebastián Martínez",
+  "pago_id": 7,
+  "producto_id": 60,
+  "producto_nombre": "Producto 60",
+  "categoria": "Accesorios",
+  "precio_unitario": 40555,
+  "cantidad": 1,
+  "total": 40555,
+  "fecha_orden": {
+    "$date": "2026-03-02T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a425cb3386640484c2721"
+  },
+  "orden_id": 8,
+  "cliente_id": 6,
+  "cliente_nombre": "Nicolás González",
+  "pago_id": 8,
+  "producto_id": 35,
+  "producto_nombre": "Producto 35",
+  "categoria": "General",
+  "precio_unitario": 120413,
+  "cantidad": 2,
+  "total": 240826,
+  "fecha_orden": {
+    "$date": "2026-03-10T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a425cb3386640484c2722"
+  },
+  "orden_id": 9,
+  "cliente_id": 8,
+  "cliente_nombre": "Alejandro Sánchez",
+  "pago_id": 9,
+  "producto_id": 80,
+  "producto_nombre": "Producto 80",
+  "categoria": "Accesorios",
+  "precio_unitario": 26148,
+  "cantidad": 3,
+  "total": 78444,
+  "fecha_orden": {
+    "$date": "2026-03-15T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a425cb3386640484c2723"
+  },
+  "orden_id": 10,
+  "cliente_id": 10,
+  "cliente_nombre": "Daniel Torres",
+  "pago_id": 10,
+  "producto_id": 12,
+  "producto_nombre": "Producto 12",
+  "categoria": "General",
+  "precio_unitario": 100704,
+  "cantidad": 1,
+  "total": 100704,
+  "fecha_orden": {
+    "$date": "2026-03-22T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a425cb3386640484c2724"
+  },
+  "orden_id": 11,
+  "cliente_id": 12,
+  "cliente_nombre": "Samuel Castro",
+  "pago_id": 11,
+  "producto_id": 95,
+  "producto_nombre": "Producto 95",
+  "categoria": "Accesorios",
+  "precio_unitario": 22868,
+  "cantidad": 5,
+  "total": 114340,
+  "fecha_orden": {
+    "$date": "2026-04-01T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a425cb3386640484c2725"
+  },
+  "orden_id": 12,
+  "cliente_id": 14,
+  "cliente_nombre": "Joaquín Morales",
+  "pago_id": 12,
+  "producto_id": 42,
+  "producto_nombre": "Producto 42",
+  "categoria": "General",
+  "precio_unitario": 95783,
+  "cantidad": 2,
+  "total": 191566,
+  "fecha_orden": {
+    "$date": "2026-04-08T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a425cb3386640484c2726"
+  },
+  "orden_id": 13,
+  "cliente_id": 1,
+  "cliente_nombre": "Sofía Herrera",
+  "pago_id": 13,
+  "producto_id": 70,
+  "producto_nombre": "Producto 70",
+  "categoria": "Accesorios",
+  "precio_unitario": 27336,
+  "cantidad": 1,
+  "total": 27336,
+  "fecha_orden": {
+    "$date": "2026-04-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a425cb3386640484c2727"
+  },
+  "orden_id": 14,
+  "cliente_id": 3,
+  "cliente_nombre": "Valentina Rodríguez",
+  "pago_id": 14,
+  "producto_id": 5,
+  "producto_nombre": "Producto 5",
+  "categoria": "General",
+  "precio_unitario": 46827,
+  "cantidad": 3,
+  "total": 140481,
+  "fecha_orden": {
+    "$date": "2026-04-20T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a425cb3386640484c2728"
+  },
+  "orden_id": 15,
+  "cliente_id": 5,
+  "cliente_nombre": "Isabella López",
+  "pago_id": 15,
+  "producto_id": 88,
+  "producto_nombre": "Producto 88",
+  "categoria": "Accesorios",
+  "precio_unitario": 61519,
+  "cantidad": 2,
+  "total": 123038,
+  "fecha_orden": {
+    "$date": "2026-04-27T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a425cb3386640484c2729"
+  },
+  "orden_id": 16,
+  "cliente_id": 7,
+  "cliente_nombre": "Camila Pérez",
+  "pago_id": 16,
+  "producto_id": 20,
+  "producto_nombre": "Producto 20",
+  "categoria": "General",
+  "precio_unitario": 65365,
+  "cantidad": 1,
+  "total": 65365,
+  "fecha_orden": {
+    "$date": "2026-05-03T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a425cb3386640484c272a"
+  },
+  "orden_id": 17,
+  "cliente_id": 9,
+  "cliente_nombre": "Luciana Ramírez",
+  "pago_id": 17,
+  "producto_id": 55,
+  "producto_nombre": "Producto 55",
+  "categoria": "Accesorios",
+  "precio_unitario": 71541,
+  "cantidad": 2,
+  "total": 143082,
+  "fecha_orden": {
+    "$date": "2026-05-10T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a425cb3386640484c272b"
+  },
+  "orden_id": 18,
+  "cliente_id": 11,
+  "cliente_nombre": "Mariana Flores",
+  "pago_id": 18,
+  "producto_id": 30,
+  "producto_nombre": "Producto 30",
+  "categoria": "General",
+  "precio_unitario": 81621,
+  "cantidad": 1,
+  "total": 81621,
+  "fecha_orden": {
+    "$date": "2026-05-15T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a425cb3386640484c272c"
+  },
+  "orden_id": 19,
+  "cliente_id": 13,
+  "cliente_nombre": "Victoria Ortega",
+  "pago_id": 19,
+  "producto_id": 98,
+  "producto_nombre": "Producto 98",
+  "categoria": "Accesorios",
+  "precio_unitario": 43410,
+  "cantidad": 3,
+  "total": 130230,
+  "fecha_orden": {
+    "$date": "2026-05-20T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a425cb3386640484c272d"
+  },
+  "orden_id": 20,
+  "cliente_id": 15,
+  "cliente_nombre": "Emilia Jiménez",
+  "pago_id": 20,
+  "producto_id": 45,
+  "producto_nombre": "Producto 45",
+  "categoria": "General",
+  "precio_unitario": 47049,
+  "cantidad": 2,
+  "total": 94098,
+  "fecha_orden": {
+    "$date": "2026-05-25T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a425cb3386640484c272e"
+  },
+  "orden_id": 21,
+  "cliente_id": 2,
+  "cliente_nombre": "Mateo Gómez",
+  "pago_id": 3,
+  "producto_id": 65,
+  "producto_nombre": "Producto 65",
+  "categoria": "Accesorios",
+  "precio_unitario": 39785,
+  "cantidad": 1,
+  "total": 39785,
+  "fecha_orden": {
+    "$date": "2026-01-28T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a425cb3386640484c272f"
+  },
+  "orden_id": 22,
+  "cliente_id": 4,
+  "cliente_nombre": "Sebastián Martínez",
+  "pago_id": 6,
+  "producto_id": 10,
+  "producto_nombre": "Producto 10",
+  "categoria": "General",
+  "precio_unitario": 112914,
+  "cantidad": 2,
+  "total": 225828,
+  "fecha_orden": {
+    "$date": "2026-02-12T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a425cb3386640484c2730"
+  },
+  "orden_id": 23,
+  "cliente_id": 6,
+  "cliente_nombre": "Nicolás González",
+  "pago_id": 9,
+  "producto_id": 82,
+  "producto_nombre": "Producto 82",
+  "categoria": "Accesorios",
+  "precio_unitario": 47231,
+  "cantidad": 3,
+  "total": 141693,
+  "fecha_orden": {
+    "$date": "2026-03-18T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a425cb3386640484c2731"
+  },
+  "orden_id": 24,
+  "cliente_id": 8,
+  "cliente_nombre": "Alejandro Sánchez",
+  "pago_id": 12,
+  "producto_id": 28,
+  "producto_nombre": "Producto 28",
+  "categoria": "General",
+  "precio_unitario": 62224,
+  "cantidad": 1,
+  "total": 62224,
+  "fecha_orden": {
+    "$date": "2026-04-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0a425cb3386640484c2732"
+  },
+  "orden_id": 25,
+  "cliente_id": 10,
+  "cliente_nombre": "Daniel Torres",
+  "pago_id": 15,
+  "producto_id": 100,
+  "producto_nombre": "Producto 100",
+  "categoria": "Accesorios",
+  "precio_unitario": 56406,
+  "cantidad": 2,
+  "total": 112812,
+  "fecha_orden": {
+    "$date": "2026-05-08T00:00:00.000Z"
+  }
+}]
